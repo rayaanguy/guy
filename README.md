@@ -1,7 +1,6 @@
 # Hackathon Profile Creator
 # About -
-this is a A Hackathon Profile Creator 
-that adds information about the person that can be helped to make a hackathon portfolio
+this is a A Hackathon Profile Creator that gives information such as skills and experience about the person that can be helped to make a hackathon portfolio
 ## Demo-
 You can view the project by clicking on the link (tbd)
 ## What Languages and Tool used -
