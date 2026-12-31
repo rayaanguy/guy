@@ -20,9 +20,12 @@ function hide() {
     outputContainer.style.display = "block";
     outputContainer.innerHTML = `<div class="output">
 <div class="heading">
-<h1>${getValue("name")}</h1>
-<h4>${getValue("title", "Title")}</h4>
+<h1>${getValue("title")}</h1>
 </div>
+<div class="box">
+<h2>name</h2>
+<h2>${getValue("name")}</h2>
+
 <div class="info">
 <div class="left">
 <div class="box">
