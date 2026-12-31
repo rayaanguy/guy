@@ -2,8 +2,8 @@ body{
   font-family: Arial, sans-serif;
   margin: 0;
   padding: 0;
-  background-color: #F0FFFF;
-  font-family: 'IBM Plex Serif', serif;
+  background-color:#4E8975;
+  font-family: 'geo', serif;
 }
 h1{
   text-align: center;
@@ -27,7 +27,7 @@ button{
   padding: 0.5rem 1rem;
   border: none;
   border-radius: 4px;
-  background-color: green;
+  background-color: #022c22;
   color: white;
   cursor: pointer;
   align-items: center;
@@ -54,13 +54,10 @@ footer{
   padding: 1rem;  
   margin: 10px 10px;
 }
-.inputfield{
-  display: flex;
-  flex-direction: column;
-}
 
 @media print{
   .info{
     display: block;
   }
 }
+
