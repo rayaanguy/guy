@@ -20,5 +20,27 @@ outpurContainer.innerHTML = ` <div class="output">
 <h2>Academic Details</h2>
 <p>${inputField["academic_Details"].value}</p>
 </div>
-<div class=`
-  
+<div class="box">
+<h2>Contact</h2>
+<p>${inputField["Contact"].value}</p>
+</div>
+<div class="right">
+<div class="box">
+<h2>Work Experience</h2>
+<p>${inputField["Work_experience"].value}</p>
+</div>
+<div class = "box"(
+<h2>Achievements</h2>
+<p>${inputField["Achievements"].value}</p>
+</div>
+<div class ="box">
+<h2>Projects</h2>
+<p>${inputField["projects"].value}</p>
+</div>
+<button onclick="print()">Print Resume</button>`;
+else {
+  main.style.display = "block";
+  isHidden = true;
+  outputContainer.style.display = "none";
+  outputContainer.innerHTML = "";
+}
