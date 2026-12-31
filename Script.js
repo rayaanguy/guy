@@ -1,46 +1,68 @@
-main.style.display = "none";
-isHidden= false;
-outputContainer.style.display = "block";
-outpurContainer.innerHTML = ` <div class="output">
+const main = document.querySelector(".Resume-Builder");
+const inputField = document.querySelector(".inputfield");
+const outputContainer = document.querySelector(".output_container");
+let isHidden = false;
+
+function getValue(...names) {
+  for (const name of names) {
+    const field = inputField.elements?.[name] || inputField[name];
+    if (field) {
+      return field.value;
+    }
+  }
+  return "";
+}
+
+function hide() {
+  if (!isHidden) {
+    main.style.display = "none";
+    isHidden = true;
+    outputContainer.style.display = "block";
+    outputContainer.innerHTML = `<div class="output">
 <div class="heading">
-<h1>${inputField["name"].value}</h1>
-<h4>${inputField["title"].value}</h4>
+<h1>${getValue("name")}</h1>
+<h4>${getValue("title", "Title")}</h4>
 </div>
 <div class="info">
 <div class="left">
 <div class="box">
 <h2>Objective</h2>
-<p>${inputField["Objective"].value}</p>
+<p>${getValue("Objective")}</p>
 </div>
 <div class="box">
 <h2>Skills</h2>
-<p>${inputField["skills"].value}</p>
+<p>${getValue("skills", "Skills")}</p>
 </div>
 <div class="box">
 <h2>Academic Details</h2>
-<p>${inputField["academic_Details"].value}</p>
+<p>${getValue("academic_Details", "Academic_details")}</p>
 </div>
 <div class="box">
 <h2>Contact</h2>
-<p>${inputField["Contact"].value}</p>
+<p>${getValue("Contact")}</p>
+</div>
 </div>
 <div class="right">
 <div class="box">
 <h2>Work Experience</h2>
-<p>${inputField["Work_experience"].value}</p>
+<p>${getValue("Work_experience", "work-experience")}</p>
 </div>
-<div class = "box"(
+<div class="box">
 <h2>Achievements</h2>
-<p>${inputField["Achievements"].value}</p>
+<p>${getValue("Achievements")}</p>
 </div>
-<div class ="box">
+<div class="box">
 <h2>Projects</h2>
-<p>${inputField["projects"].value}</p>
+<p>${getValue("projects", "Projects")}</p>
 </div>
-<button onclick="print()">Print Resume</button>`;
-else {
-  main.style.display = "block";
-  isHidden = true;
-  outputContainer.style.display = "none";
-  outputContainer.innerHTML = "";
+</div>
+</div>
+<button onclick="print()">Print Resume</button>
+</div>`;
+  } else {
+    main.style.display = "block";
+    isHidden = false;
+    outputContainer.style.display = "none";
+    outputContainer.innerHTML = "";
+  }
 }
