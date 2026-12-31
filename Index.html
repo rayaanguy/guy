@@ -2,21 +2,20 @@
 <html>
   <head>
     <title>Hackathon Profile builder</title>
-    <link rel="stylesheet" href="Style.css"/>
+    <link rel="stylesheet" href="Style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geo:ital@0;1&display=swap" rel="stylesheet">
   </head>
   <body>
   <section class="Resume-Builder">
     <div class="container">
-     <h1>Resume Creator</h1>
+     <h1>Hackathon Profile builder</h1>
       <div class="resume_container">
         <form class="inputfield">
           <input type="text" name="name" placeholder="Your name" title="Enter you Name"/>
-          <input type="text" name="title" placeholder="Enter Title/Sub Heading" title="Title/Subheading"/>
-          <textarea name="work_experience" placeholder="Work experience"
-            cols="40" rows="3" title="Enter your work experience"></textarea>
+          <input type="text" name="title" placeholder="Enter Title/Sub Heading like - My Hackathon Profile" title="Title/Subheading"/>
+          <textarea name="work_experience" placeholder="Coding experience"  cols="40" rows="3" title="Enter your Coding experience"></textarea>
           <textarea name="academic_Details" placeholder="Academic details" cols="40" rows="3" title="Enter your Academic Details"></textarea>
           <input type="text" placeholder="Objective" title="Enter your Objective" name="Objective"/>
           <textarea name="skills" placeholder="Skills" cols="40" rows="3" title="Enter your Skills"></textarea>
@@ -25,6 +24,7 @@
           <textarea name="Contact" placeholder="Contact Information" cols="40" rows="3" title="Enter your Contacts like Github ,Slack "></textarea>
           
         </form>
+        
       </div>
       <footer>
        <h4>Created By Rayaan with &lt;3</h4>
@@ -32,7 +32,7 @@
     </div> 
   </section>
     <div class="output_container"></div>
-    <button onclick="hide()">
+    <button id="h" onclick="hide()">
       Generate/Edit
     </button>
     <script src="Script.js"></script>
