@@ -23,7 +23,7 @@ function hide() {
 <h1>${getValue("title")}</h1>
 </div>
 <div class="box">
-<h2>name</h2>
+<h2>Name</h2>
 <h2>${getValue("name")}</h2>
 
 <div class="info">
@@ -47,8 +47,8 @@ function hide() {
 </div>
 <div class="right">
 <div class="box">
-<h2>Work Experience</h2>
-<p>${getValue("Work_experience", "work-experience")}</p>
+<h2>Coding Experience</h2>
+<p>${getValue("work_experience", "work-experience")}</p>
 </div>
 <div class="box">
 <h2>Achievements</h2>
